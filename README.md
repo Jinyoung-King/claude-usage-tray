@@ -12,6 +12,11 @@ Claude 사용량(5시간 세션, 주간 한도)을 윈도우 작업 표시줄과
 - 코드 서명 인증서가 없어 "Windows의 PC 보호" 경고가 뜰 수 있습니다.
 - 제거는 윈도우 **설정 > 앱 > 설치된 앱**에서 합니다.
 
+## 문제가 생기면
+
+오른쪽 클릭 메뉴의 **설정 > 진단 정보 복사**를 누른 뒤 [Issues](https://github.com/Jinyoung-King/claude-usage-tray/issues)에 붙여 넣어 주세요.
+버전, 윈도우와 작업 표시줄 정보, 최근 오류만 복사하며 로그인 토큰과 계정 정보는 들어가지 않습니다.
+
 ## 앱이 하는 일
 
 - `%USERPROFILE%\.claude\.credentials.json`에 저장된 Claude Code 로그인 토큰을 읽어 `api.anthropic.com`에서 사용량을 조회합니다.
