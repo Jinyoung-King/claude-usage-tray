@@ -1,5 +1,7 @@
 # Claude Usage Tray (비공식)
 
+[English](#english)
+
 Claude 사용량(5시간 세션, 주간 한도)을 윈도우 작업 표시줄과 트레이에 보여주는 작은 앱입니다.
 **Anthropic이 만들거나 보증하는 앱이 아닙니다.**
 
@@ -28,3 +30,37 @@ Claude 사용량(5시간 세션, 주간 한도)을 윈도우 작업 표시줄과
 사용 전에 Anthropic 약관을 직접 확인하세요. 이 앱은 아무런 보증 없이 제공됩니다.
 
 Claude는 Anthropic의 상표입니다.
+
+---
+
+## English
+
+A small Windows app that shows your Claude usage (5-hour session and weekly limits) on the taskbar and in the tray.
+**This app is not made or endorsed by Anthropic.**
+
+### Install
+
+Download `ClaudeUsageTray-Setup-<version>.exe` from the [latest release](https://github.com/Jinyoung-King/claude-usage-tray/releases/latest) and run it.
+
+- For 64-bit Windows, tested on Windows 11 only. No administrator rights needed.
+- Claude Code must be installed to sign in.
+- The app has no code-signing certificate, so Windows may show a "Windows protected your PC" warning.
+- The app follows your Windows display language (Korean or English). Change it in **Settings > Language** from the right-click menu.
+- To remove it, go to **Settings > Apps > Installed apps** in Windows.
+
+### What it does
+
+- Reads the Claude Code sign-in token in `%USERPROFILE%\.claude\.credentials.json` to check your usage at `api.anthropic.com`.
+- Refreshes an expired token at `platform.claude.com` and saves it to the same file. The token is sent only to these two places.
+- Keeps times and usage for the last 7 days and daily usage for the last 4 weeks in `%LOCALAPPDATA%\ClaudeUsageTray`. This never leaves your PC and is deleted when you remove the app.
+- Checks this repository for a new version once a day. Only files signed by the developer are installed, and only when you click to install.
+
+Checking usage and refreshing tokens this way is not officially supported by Anthropic. It may stop working without notice,
+so please check Anthropic's terms before using it. The app comes with no warranty.
+
+### Problems
+
+Choose **Settings > Copy diagnostics** from the right-click menu and paste the result into an [issue](https://github.com/Jinyoung-King/claude-usage-tray/issues).
+It contains version details, Windows and taskbar information and recent errors, but no sign-in tokens or account details.
+
+Claude is a trademark of Anthropic.
