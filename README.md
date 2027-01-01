@@ -16,6 +16,7 @@ Claude 사용량(5시간 세션, 주간 한도)을 윈도우 작업 표시줄과
 
 - `%USERPROFILE%\.claude\.credentials.json`에 저장된 Claude Code 로그인 토큰을 읽어 `api.anthropic.com`에서 사용량을 조회합니다.
 - 토큰이 만료되면 `platform.claude.com`에서 갱신하고 같은 파일에 저장합니다. 토큰은 이 두 곳으로만 보냅니다.
+- 최근 7일의 시각과 사용률을 `%LOCALAPPDATA%\ClaudeUsageTray`에 저장합니다. 이 PC 밖으로 보내지 않으며 앱을 제거하면 지워집니다.
 - 하루에 한 번 이 저장소에서 새 버전을 확인합니다. 제작자의 서명이 맞는 파일만 설치하며, 설치는 직접 눌러야 시작됩니다.
 
 사용량 조회와 토큰 갱신은 Anthropic이 공식 지원하는 방식이 아닙니다. 예고 없이 동작하지 않을 수 있으며,
